@@ -1,0 +1,30 @@
+project_id = "onylejxfwelztbbjwqpm"
+
+[functions.generate-quiz]
+verify_jwt = true
+
+[functions.suggest-next]
+verify_jwt = true
+
+[functions.doubt-solver]
+verify_jwt = true
+
+[functions.generate-mock]
+verify_jwt = true
+
+[functions.analyze-mock]
+verify_jwt = true
+
+[functions.wipe-auth-users]
+verify_jwt = false
+
+[functions.youtube-search]
+enabled = true
+verify_jwt = false
+import_map = "./functions/youtube-search/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/youtube-search/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/youtube-search/*.html" ]
