@@ -48,6 +48,11 @@ npm run dev
 
 Edge functions require `GROQ_API_KEY` (and `LOVABLE_API_KEY` where used) set as Supabase secrets, not in `.env` — they run server-side.
 
+The floating admissions assistant uses `VITE_SALES_ASSISTANT_URL`. If it is not
+set, it defaults to the Nova Growth AI Sales Agent demo. For public visitors,
+point this variable to a publicly accessible deployment of the configured
+education sales assistant.
+
 Tests:
 ```bash
 npm test

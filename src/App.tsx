@@ -11,6 +11,7 @@ import Teacher from "./pages/Teacher.tsx";
 import Compete from "./pages/Compete.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import { ProtectedRoute } from "./components/ProtectedRoute";
+import { EducationSalesAssistant } from "./components/EducationSalesAssistant";
 
 const queryClient = new QueryClient();
 
@@ -29,6 +30,7 @@ const App = () => (
           <Route path="/teacher" element={<ProtectedRoute role="teacher"><Teacher /></ProtectedRoute>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <EducationSalesAssistant />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
